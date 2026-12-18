@@ -4,6 +4,6 @@ Static training dashboard. Serve index.html with any static host or run `python3
 
 Demo photos from Free Exercise DB. Font, parser and body diagram licenses are included in index.html.
 
-[Open Liftlog](https://liftlog-mb4.vercel.app/)
+[Open Liftlog](https://liftlog-mb4-app.vercel.app/)
 
 Keep workout exports private. Never commit your CSV or an HTML copy with embedded workout history.
